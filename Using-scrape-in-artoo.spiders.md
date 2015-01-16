@@ -8,10 +8,12 @@ This is a typical two step scraping.
 
 I got both scraping working, from the index page and content page, but don't know how to put them together. Please give the simplest example possible. If you can't think of a better example, you can use year 2014 Debian users Mailing Lists archive at https://lists.debian.org/debian-user/ as the example, in which the second scrapped is as simple as:
 
+```javascript
 var topicList = artoo.scrape('li>strong>a', {
   url: 'href',
   title: 'text'
 });
+```
 
 Pleas help.
 Thanks
